@@ -1,0 +1,23 @@
+1991 -> 1996
+
+james gosling
+
+vinod khosla
+1981 -> sun microsystem (oak)
+ charactistics 
+ --- Platform independent ---
+
+ 1) compiler
+ 2) Jvm(interpreter)
+
+ --- multithreding --- (multple program at same time)
+ --- automatic memory management---
+ ---garbage collection--- (for automatic deletion)
+ ---secure---
+ ---robust---
+
+
+
+
+
+
